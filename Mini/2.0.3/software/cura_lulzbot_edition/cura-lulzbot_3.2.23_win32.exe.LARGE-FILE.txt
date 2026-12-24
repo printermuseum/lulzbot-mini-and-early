@@ -1,0 +1,4 @@
+This file is too large for a GitHub repo (158 MB).
+Download: https://github.com/printermuseum/lulzbot/releases/tag/large-files
+File name there: cura-lulzbot_3.2.23_win32.exe
+sha256: b549998d4fc56d2cd7901189979b30f085c8a6a577896b54d01d9f1a89c82bd7

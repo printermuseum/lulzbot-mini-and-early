@@ -1,0 +1,4 @@
+This file is too large for a GitHub repo (120 MB).
+Download: https://github.com/printermuseum/lulzbot/releases/tag/large-files
+File name there: fad4f2d0-cura-lulzbot_3.2.23_amd64.deb
+sha256: fad4f2d0ce47fc6149c18d6b33c733d3912368bc428dd6c0336f6b573e1268e6
