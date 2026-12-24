@@ -1,0 +1,8 @@
+Notes on the fine configuration with auto-support
+
+Print temperatures: 230C nozzle / 85C bed
+
+This configuration is ideal for producing artistic prints, demo parts, or any other object where a flawless finish is more important than a short print duration. The infill is only set to 30%, which might not be suitable for parts that need to be strong. If you'd like a stronger part, simply change the infill density setting under print settings in slic3r. This print uses a 0.14mm layer thickness, which produces beautifull surfaces while not forcing astronomically long print times. However if you do wish to go to a smaller layer thickness, simply decrease the layer height setting in print settings (0.75 microns is the recommended minimum, however the TAZ will print all the way down at 0.05mm layers).
+
+This configuration is identical to the standard fine_ABS configuration, but turns on slic3r's automatic support generation. This uses the same ABS that the part is printed in to build up custom support structures which hold up overhangs and ceilings. The support is designed to break away easily, this is best done with a set of needle-nose pliers and an exacto knife.
+

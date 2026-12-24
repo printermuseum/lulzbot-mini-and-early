@@ -1,0 +1,156 @@
+\indexentry{warnings}{viii}
+\indexentry{hazards}{viii}
+\indexentry{electronics}{viii}
+\indexentry{wires}{viii}
+\indexentry{power supply}{viii}
+\indexentry{extruder}{viii}
+\indexentry{heater block}{viii}
+\indexentry{temperature}{viii}
+\indexentry{burns}{viii}
+\indexentry{static}{ix}
+\indexentry{instructions}{12}
+\indexentry{foam padding}{12}
+\indexentry{filament spool}{12}
+\indexentry{power supply}{12}
+\indexentry{shipping clamps}{13}
+\indexentry{x-end motor mount}{13}
+\indexentry{idler}{13}
+\indexentry{blue tape}{13}
+\indexentry{PET tape}{13}
+\indexentry{end stops}{16}
+\indexentry{RAMPS}{16}
+\indexentry{wires}{16}
+\indexentry{power supply}{18}
+\indexentry{USB cable}{18}
+\indexentry{plugs}{18}
+\indexentry{power switch}{18}
+\indexentry{RAMPS}{18}
+\indexentry{spool}{19}
+\indexentry{wrench}{19}
+\indexentry{pliers}{19}
+\indexentry{PTFE tube}{20}
+\indexentry{software}{26}
+\indexentry{GNU/Linux}{26}
+\indexentry{Macintosh}{26}
+\indexentry{Windows}{26}
+\indexentry{operating system}{26}
+\indexentry{download}{26}
+\indexentry{gcode}{26}
+\indexentry{STL}{26}
+\indexentry{CAD}{26}
+\indexentry{resolution}{26}
+\indexentry{Slic3r}{26}
+\indexentry{download}{26}
+\indexentry{configuration}{27}
+\indexentry{STL}{27}
+\indexentry{plater}{27}
+\indexentry{gcode}{28}
+\indexentry{extruder}{28}
+\indexentry{extrusion}{28}
+\indexentry{temperature}{28}
+\indexentry{gcode}{28}
+\indexentry{SD card}{28}
+\indexentry{Printrun}{28}
+\indexentry{pronterface}{28}
+\indexentry{GNU/Linux}{28}
+\indexentry{connecting}{28}
+\indexentry{Printrun}{28}
+\indexentry{USB cable}{28}
+\indexentry{port}{28}
+\indexentry{baud rate}{28}
+\indexentry{Printrun}{29}
+\indexentry{hot end}{29}
+\indexentry{temperature}{30}
+\indexentry{extrude}{30}
+\indexentry{hot end}{30}
+\indexentry{manual controls}{30}
+\indexentry{axes}{30}
+\indexentry{X axis}{30}
+\indexentry{Y axis}{30}
+\indexentry{Z axis}{30}
+\indexentry{home}{31}
+\indexentry{motors}{31}
+\indexentry{end stops}{31}
+\indexentry{load files}{31}
+\indexentry{gcode}{31}
+\indexentry{Printrun}{31}
+\indexentry{CAD}{32}
+\indexentry{software}{32}
+\indexentry{STL}{32}
+\indexentry{FreeCAD}{33}
+\indexentry{GNU/Linux}{33}
+\indexentry{Windows}{33}
+\indexentry{Macintosh}{33}
+\indexentry{OpenSCAD}{33}
+\indexentry{GNU/Linux}{33}
+\indexentry{Windows}{33}
+\indexentry{Macintosh}{33}
+\indexentry{Blender}{33}
+\indexentry{GNU/Linux}{33}
+\indexentry{Windows}{33}
+\indexentry{Macintosh}{33}
+\indexentry{wing nuts}{36}
+\indexentry{filament spool}{36}
+\indexentry{spool}{36}
+\indexentry{feed tube}{36}
+\indexentry{temperature}{40}
+\indexentry{filament}{40}
+\indexentry{hot end}{40}
+\indexentry{maintainence}{46}
+\indexentry{smooth rods}{46}
+\indexentry{bushings}{46}
+\indexentry{lubricant}{46}
+\indexentry{PET tape}{46}
+\indexentry{glass}{46}
+\indexentry{acetone}{46}
+\indexentry{hobbed bolt}{46}
+\indexentry{extruder jam}{46}
+\indexentry{software}{47}
+\indexentry{download}{47}
+\indexentry{wiring}{47}
+\indexentry{belts}{47}
+\indexentry{hot end}{47}
+\indexentry{acetone}{47}
+\indexentry{advanced techniques}{50}
+\indexentry{nozzle}{50}
+\indexentry{high resolution}{50}
+\indexentry{hot end}{50}
+\indexentry{threaded extension}{50}
+\indexentry{wrench}{50}
+\indexentry{heater block}{50}
+\indexentry{anti-seize}{51}
+\indexentry{acetone}{51}
+\indexentry{ABS}{51}
+\indexentry{warping}{51}
+\indexentry{bottle}{51}
+\indexentry{PET tape}{51}
+\indexentry{1.75mm filament}{51}
+\indexentry{PTFE tube}{51}
+\indexentry{source code}{56}
+\indexentry{download}{56}
+\indexentry{latex}{56}
+\indexentry{STL}{56}
+\indexentry{gcode}{56}
+\indexentry{printed parts}{56}
+\indexentry{calibration}{56}
+\indexentry{novelties}{56}
+\indexentry{electronics}{56}
+\indexentry{Arduino Mega}{56}
+\indexentry{PCB Heatbed}{56}
+\indexentry{RAMPS}{56}
+\indexentry{SDRAMPS}{56}
+\indexentry{bill of materials}{56}
+\indexentry{Budaschnozzle}{56}
+\indexentry{hardware}{56}
+\indexentry{aluminum extrusions}{56}
+\indexentry{y plates}{56}
+\indexentry{software}{56}
+\indexentry{Slic3r}{56}
+\indexentry{Printrun}{56}
+\indexentry{Marlin}{56}
+\indexentry{technical support}{58}
+\indexentry{community support}{58}
+\indexentry{Freenode}{58}
+\indexentry{IRC}{58}
+\indexentry{RepRap}{58}
+\indexentry{forums}{58}

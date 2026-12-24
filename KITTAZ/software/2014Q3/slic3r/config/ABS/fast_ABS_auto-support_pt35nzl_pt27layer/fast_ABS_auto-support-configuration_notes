@@ -1,0 +1,13 @@
+Notes on the fast configuration with auto-support
+
+Print temperatures: 230C nozzle / 85C bed
+	
+This configuration is ideal for producing quick prototypes, fixtures or any other object where a short print time is more important that a flawless finish. The infill is only set to 15%, which might not be suitable for parts that need to be strong. If you'd like a stronger part, simply change the infill density setting under print settings in slic3r.
+
+*Spires and very small parts sometimes don't have enough time to cool sufficiently, although it can be made to print decent spires and small parts by: 
+	-Print several small parts in the same print, spaced across the print area
+	-Pring using a fan, such as: http://devel.alephobjects.com/lulzbot/TAZ/Guava/production_parts/test_parts/fan_duct/
+
+
+This configuration is identical to the standard fast_ABS configuration, but turns on slic3r's automatic support generation. This uses the same ABS that the part is printed in to build up custom support structures which hold up overhangs and ceilings. The support is designed to break away easily, this is best done with a set of needle-nose pliers and an exacto knife.
+

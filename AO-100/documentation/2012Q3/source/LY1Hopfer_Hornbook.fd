@@ -1,0 +1,3 @@
+\DeclareFontFamily{LY1}{Hopfer_Hornbook}{}
+\DeclareFontShape{LY1}{Hopfer_Hornbook}{m}{n}%
+	{ <-> LY1--Hopfer_Hornbook-Regular }{}

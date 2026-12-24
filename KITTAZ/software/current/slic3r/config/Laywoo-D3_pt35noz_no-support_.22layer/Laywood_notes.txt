@@ -1,0 +1,6 @@
+Laywoo-D3 Notes
+
+Print temperatures: 180C nozzle / 50C bed
+	* you can drop the extrusion temperature as low as 160 or as high as 210 to get different coloration or simulate wood-grain.
+
+Laywood prints easily and warps little, but be careful if using a smaller nozzle (.35 or smaller) as the wood particles in the filament can sometimes bunch up and cause the nozzle to clog.

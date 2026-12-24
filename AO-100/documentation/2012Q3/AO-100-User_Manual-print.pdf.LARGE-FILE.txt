@@ -1,0 +1,4 @@
+This file is too large for a GitHub repo (109 MB).
+Download: https://github.com/printermuseum/lulzbot/releases/tag/large-files
+File name there: AO-100-User_Manual-print.pdf
+sha256: 4d8e3e729c650465b100b78da552cfb5aea5dd4d3d4380715b74d7eb16a38fe2

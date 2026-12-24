@@ -1,0 +1,56 @@
+\select@language {english}
+\contentsline {chapter}{\emph {WARNINGS}\\ {Safety Information}}{vii}
+\contentsline {section}{Read Me First!}{viii}
+\contentsline {section}{Hazards and Warnings}{viii}
+\contentsline {subsection}{\leavevmode {\color {red}Electric Shock Hazard}}{viii}
+\contentsline {subsection}{\leavevmode {\color {red}Burn Hazard}}{viii}
+\contentsline {subsection}{\leavevmode {\color {red}Fire Hazard}}{viii}
+\contentsline {subsection}{\leavevmode {\color {red}Pinch Hazard}}{ix}
+\contentsline {subsection}{\leavevmode {\color {red}Static Charge}}{ix}
+\contentsline {subsection}{\leavevmode {\color {red}Age Warning}}{ix}
+\contentsline {chapter}{\chapternumberline {1}\emph {Unpacking Your Printer}}{11}
+\contentsline {chapter}{\chapternumberline {2}\emph {Setup Your Printer}}{15}
+\contentsline {chapter}{\chapternumberline {3}\emph {3D Printer Software}}{25}
+\contentsline {section}{\numberline {3.1}Software Overview}{26}
+\contentsline {section}{\numberline {3.2}Slic3r}{26}
+\contentsline {subsection}{Loading Configurations}{27}
+\contentsline {subsection}{Loading STL files}{27}
+\contentsline {subsection}{Export Gcode files}{28}
+\contentsline {section}{\numberline {3.3}Printrun}{28}
+\contentsline {subsection}{Connecting the Printer}{28}
+\contentsline {subsection}{Printer Controls}{29}
+\contentsline {subsection}{Loading Print Files}{31}
+\contentsline {section}{\numberline {3.4}CAD and 3D Modeling Software}{32}
+\contentsline {subsection}{FreeCAD}{33}
+\contentsline {subsection}{OpenSCAD}{33}
+\contentsline {subsection}{Blender}{33}
+\contentsline {chapter}{\chapternumberline {4}\emph {Loading Filament}}{35}
+\contentsline {chapter}{\chapternumberline {5}\emph {Your First 3D Print}}{39}
+\contentsline {section}{\numberline {5.1}Set Temperature}{40}
+\contentsline {section}{\numberline {5.2}Load Filament}{40}
+\contentsline {section}{\numberline {5.3}Home Printer}{41}
+\contentsline {section}{\numberline {5.4}Load File}{43}
+\contentsline {section}{\numberline {5.5}Remove Part}{44}
+\contentsline {chapter}{\chapternumberline {6}\emph {Maintaining Your 3D Printer}}{45}
+\contentsline {section}{\numberline {6.1}Overview}{46}
+\contentsline {section}{\numberline {6.2}Smooth Rods}{46}
+\contentsline {section}{\numberline {6.3}PET Tape}{46}
+\contentsline {section}{\numberline {6.4}Hobbed Bolt}{46}
+\contentsline {section}{\numberline {6.5}Software}{47}
+\contentsline {section}{\numberline {6.6}Wiring}{47}
+\contentsline {section}{\numberline {6.7}Belts}{47}
+\contentsline {section}{\numberline {6.8}Hot End}{47}
+\contentsline {chapter}{\chapternumberline {7}\emph {Advanced Usage}}{49}
+\contentsline {section}{\numberline {7.1}Intro}{50}
+\contentsline {section}{\numberline {7.2}Changing nozzles}{50}
+\contentsline {section}{\numberline {7.3}ABS/Acetone Glue}{51}
+\contentsline {section}{\numberline {7.4}Using 1.75mm Filament}{51}
+\contentsline {chapter}{\chapternumberline {8}\emph {Hardware and Software Source Code}}{55}
+\contentsline {chapter}{\chapternumberline {9}\emph {3D Printer Support}}{57}
+\contentsline {section}{\numberline {9.1}Aleph Objects, Inc.}{58}
+\contentsline {section}{\numberline {9.2}Community}{58}
+\contentsline {chapter}{\chapternumberline {10}\emph {Contact Information}}{59}
+\contentsline {section}{\numberline {10.1}Support}{60}
+\contentsline {section}{\numberline {10.2}Sales}{60}
+\contentsline {section}{\numberline {10.3}Websites}{60}
+\contentsline {chapter}{Index}{61}

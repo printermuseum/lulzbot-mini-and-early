@@ -1,0 +1,7 @@
+\DeclareFontFamily{LY1}{IM_FELL_DW_Pica_PRO}{}
+\DeclareFontShape{LY1}{IM_FELL_DW_Pica_PRO}{m}{n}%
+        { <-> LY1--IM_FELL_DW_Pica_PRO-Regular }{}
+\DeclareFontShape{LY1}{IM_FELL_DW_Pica_PRO}{m}{it}{ <-> LY1--IM_FELL_DW_Pica_PRO-It }{}
+\DeclareFontShape{LY1}{IM_FELL_DW_Pica_PRO}{m}{sc}%
+	{ <-> LY1--IM_FELL_DW_Pica_PRO-Regular--fsmcp }{}
+           
