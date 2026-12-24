@@ -1,0 +1,2 @@
+14bf0585313ca9b8f0298ae243ccdf38  Marlin_Mini2_AerostruderV2_1.1.8.62_f3e0540ca.config
+967fd8c181c0278bd5e7023bf0f55b47  Marlin_Mini2_AerostruderV2_1.1.8.62_f3e0540ca.hex

@@ -1,0 +1,26 @@
+LulzBot Prusa Mendel Iteration 2.0
+
+See http://reprap.org/wiki/LulzBot/Prusa_Mendel for more info about our Prusa iteration.
+
+Derived from:
+Prusa Mendel 1.0
+
+
+Prusa Mendel part list:
+
+To print (not including the extruder drive):
+
+4x frame-vertex-with-foot
+2x frame-vertex-without-foot
+2x coupling
+1x x-carriage
+1x x-end-idler
+1x x-end-motor
+2x z-motor-mount
+4x belt-clamp
+8x bar-clamp
+2x rod-clamp
+1x y-motor-bracket
+3x endstop-holder
+
+
