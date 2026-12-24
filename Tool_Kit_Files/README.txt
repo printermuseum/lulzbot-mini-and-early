@@ -1,0 +1,1 @@
+These are the files included on USB drives and SD cards included in LulzBot 3D Printer Tool Kits. The contents of the 'General_Files' directory is included with every printer.
